@@ -1,0 +1,4 @@
+interface:
+  display_name: "Doc Changelog Maintainer"
+  short_description: "Sync docs and changelog after each code change"
+  default_prompt: "Use $doc-changelog-maintainer to update CHANGELOG.md and docs/PROJECT_MEMORY.md for this task."
